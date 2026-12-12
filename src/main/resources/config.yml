@@ -1,0 +1,41 @@
+#################################################################################################
+#      _  __          _                      _                      _                           #
+#     | |/ /   __ _  | |_   ___   _   _     / \    __   __   __ _  | |_    __ _   _ __   ___    #
+#     | ' /   / _` | | __| / __| | | | |   / _ \   \ \ / /  / _` | | __|  / _` | | '__| / __|   #
+#     | . \  | (_| | | |_  \__ \ | |_| |  / ___ \   \ V /  | (_| | | |_  | (_| | | |    \__ \   #
+#     |_|\_\  \__,_|  \__| |___/  \__,_| /_/   \_\   \_/    \__,_|  \__|  \__,_| |_|    |___/   #
+#                                                                                               #
+#################################################################################################
+#-                           *\ Created by Katsutori Studio © /*                               -#
+#################################################################################################
+
+config:
+
+  # Use your own MySQL database, by activating the option below,
+  # the default database is SQLite.
+  database:
+    enable: false
+    host: 'localhost'
+    port: 3306
+    database: 'minecraft'
+    username: 'username'
+    password: 'password'
+
+  # The texture pack that will be sent to the player when they join the server.
+  # The texture pack must be in a .zip format and uploaded to a file-hosting service.
+  texture-pack:
+    enable: true
+    # The URL of the texture pack.
+    link: "https://download.mc-packs.net/pack/05c280a381787f7de68cef626ab1ba28dc24fa64.zip"
+
+  messages:
+    prefix: " &a&l✔ &8| #db3c3c&lK#de3d3d&la#e23e3e&lt#e53f3f&ls#e84040&lu#eb4141&lA#ef4141&lv#f24242&la#f54343&lt#f84444&la#fc4545&lr#ff4646&ls &8: &f"
+    no-args: "&lUsage: &e/ka <reload/download/avatar> &fto use command."
+    no-args-download: "&lUsage: &e/ka download <player> &fto use command."
+    no-args-avatar: "&lUsage: &e/ka avatar <size> <player> &fto use command."
+    no-avatar-found: "&cNo avatar found for the player, please use /ka download <player> to download the player's head."
+    avatar-size: "&cThe size of the avatar must be SMALL, MEDIUM, NORMAL or LARGE."
+    reload: "&fThe plugin has been reloaded."
+    download: "&fThe player's &e%player% &fhead has been downloaded."
+    download-head-error: "&cAn error occurred while downloading the player's head."
+    no-permission: "&cYou do not have permission to use this command."
